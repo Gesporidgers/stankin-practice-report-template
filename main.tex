@@ -1,0 +1,42 @@
+\documentclass[14pt,a4paper,oneside]{extarticle}
+
+\input{config.tex}
+
+\input{preambule.tex}
+
+
+\begin{document}
+	\sloppy
+	\hbadness=100000
+	
+	\pagestyle{empty}
+    \input{title.tex}
+    \newpage
+    
+    \pagestyle{empty}
+    \input{title_assign.tex}
+    \newpage
+    
+    \pagestyle{empty}
+    \input{assign.tex}
+    \newpage
+    
+    \renewcommand{\arraystretch}{1.5} 
+    
+    \pagestyle{fancy}
+    \renewcommand{\contentsname}{ОГЛАВЛЕНИЕ}
+    \tableofcontents
+    \newpage
+
+	\pagestyle{fancy}
+    \input{content.tex}
+    
+\end{document}
+
+
+
+
+
+
+
+
